@@ -12,7 +12,7 @@ st.write('Explore os dados dos anúncios de veículos.')
 hist_button = st.button('Construir histograma')
 
 if hist_button:
-    st.write('Histograma do preço dos veículos')
+    st.write('Histograma da quilometragem dos veículos')
 
     fig = px.histogram(
         car_data,
