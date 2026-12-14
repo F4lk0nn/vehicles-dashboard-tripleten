@@ -36,4 +36,4 @@ O projeto utiliza o arquivo `vehicles_us.csv`, contendo informações de anúnci
 
 ## Autor
 
-Estudante de Análise de Dados — TripleTen.
+Hérick Mello - Estudante de Análise de Dados — TripleTen.
